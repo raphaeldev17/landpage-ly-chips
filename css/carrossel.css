@@ -1,0 +1,219 @@
+@charset "utf-8";
+.carrossel-wrapper {
+    width: 100%;
+    max-width: 950px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carrossel-wrapper input[type="radio"] {
+    display: none;
+}
+
+/* Altura do palco acompanha proporcionalmente a altura do cartão */
+.palco {
+    position: relative;
+    width: 100%;
+    height: calc(var(--altura-card) * 1.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-carrossel {
+    position: absolute;
+    width: var(--largura-card);
+    height: var(--altura-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+    cursor: pointer;
+    transition: transform 0.5s ease, opacity 0.5s ease, filter 0.5s ease;
+}
+
+.card-carrossel img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-carrossel-1 {
+    animation: girar1 6s infinite;
+}
+
+.card-carrossel-2 {
+    animation: girar2 6s infinite;
+}
+
+.card-carrossel-3 {
+    animation: girar3 6s infinite;
+}
+
+.palco:hover .card-carrossel {
+    animation-play-state: paused;
+}
+
+#item-1:checked~.palco .card-carrossel,
+#item-2:checked~.palco .card-carrossel,
+#item-3:checked~.palco .card-carrossel {
+    animation: none;
+}
+
+/* Foto 1 no centro */
+#item-1:checked~.palco .card-carrossel-1 {
+    transform: translateX(0) scale(1.15);
+    z-index: 3;
+    opacity: 1;
+    filter: brightness(1);
+}
+
+#item-1:checked~.palco .card-carrossel-2 {
+    transform: translateX(var(--distancia)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+#item-1:checked~.palco .card-carrossel-3 {
+    transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+/* Foto 2 no centro */
+#item-2:checked~.palco .card-carrossel-2 {
+    transform: translateX(0) scale(1.15);
+    z-index: 3;
+    opacity: 1;
+    filter: brightness(1);
+}
+
+#item-2:checked~.palco .card-carrossel-3 {
+    transform: translateX(var(--distancia)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+#item-2:checked~.palco .card-carrossel-1 {
+    transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+/* Foto 3 no centro */
+#item-3:checked~.palco .card-carrossel-3 {
+    transform: translateX(0) scale(1.15);
+    z-index: 3;
+    opacity: 1;
+    filter: brightness(1);
+}
+
+#item-3:checked~.palco .card-carrossel-1 {
+    transform: translateX(var(--distancia)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+#item-3:checked~.palco .card-carrossel-2 {
+    transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+    z-index: 1;
+    opacity: 0.78;
+    filter: brightness(0.8);
+}
+
+/* Animações usando a variável --distancia */
+@keyframes girar1 {
+    0%, 28% {
+        transform: translateX(0) scale(1.15);
+        z-index: 3;
+        opacity: 1;
+        filter: brightness(1);
+    }
+
+    33%, 61% {
+        transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    66%, 94% {
+        transform: translateX(var(--distancia)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    100% {
+        transform: translateX(0) scale(1.15);
+        z-index: 3;
+        opacity: 1;
+        filter: brightness(1);
+    }
+}
+
+@keyframes girar2 {
+    0%, 28% {
+        transform: translateX(var(--distancia)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    33%, 61% {
+        transform: translateX(0) scale(1.15);
+        z-index: 3;
+        opacity: 1;
+        filter: brightness(1);
+    }
+
+    66%, 94% {
+        transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    100% {
+        transform: translateX(var(--distancia)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+}
+
+@keyframes girar3 {
+    0%, 28% {
+        transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    33%, 61% {
+        transform: translateX(var(--distancia)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+
+    66%, 94% {
+        transform: translateX(0) scale(1.15);
+        z-index: 3;
+        opacity: 1;
+        filter: brightness(1);
+    }
+
+    100% {
+        transform: translateX(calc(var(--distancia) * -1)) scale(0.85);
+        z-index: 1;
+        opacity: 0.78;
+        filter: brightness(0.8);
+    }
+}

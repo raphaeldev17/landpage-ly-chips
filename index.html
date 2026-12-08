@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L&Y Chips</title>
+    <link rel="icon" type="image/png" sizes="48x48" href="imgs/favicons/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="imgs/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="imgs/favicons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="imgs/favicons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/8948c6e2bd.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!---------------------------- Cabeçalho ------------------------------>
+    <header>
+        <nav>
+            <a href="#home"><img src="imgs/logo-ly-chips-quadrado.png" alt="logo da ly chips"></a>
+
+            <button><i class="fa-solid fa-bars"></i></button>
+            <ul>
+                <li><a href="#produtos" class="link-list">Produtos</a></li>
+                <li><a href="#onde-encontrar" class="link-list">Onde Encontrar</a></li>
+                <li><a href="#quem-somos" class="link-list">Quem Somos</a></li>
+                <li><a href="#contato" class="link-list">Contato</a></li>
+            </ul>
+            <a href="#contato" class="link-contato">Quero Revender</a>
+        </nav>
+    </header>
+    <!-------------------------Conteúdo Principal--------------------------------->
+    <main>
+        <!--Home-->
+        <article class="home" id="home">
+            <div class="descricao-home">
+                <h1>Chips feitos em casa, direto do campo.</h1>
+                <p>
+                    Mandioca, batata-doce e banana, em pacotes de 70g. Vendemos para comércios: lojas, mercados, empórios,
+                    entre outros.
+                </p>
+                <a href="#contato" id="button-home-1">Quero Revender</a>
+                <a href="#onde-encontrar" id="button-home-2">Achar na minha cidade</a>
+            </div>
+            <!--Carrossel-->
+            <div class="carrossel-wrapper">
+                <input type="radio" name="slider" id="item-1">
+                <input type="radio" name="slider" id="item-2">
+                <input type="radio" name="slider" id="item-3">
+
+                <div class="palco">
+                    <label for="item-1" class="card-carrossel card-carrossel-1">
+                        <img src="imgs/foto-pacote -chips-banana.jpeg" alt="Chips de Banana">
+                    </label>
+
+                    <label for="item-2" class="card-carrossel card-carrossel-2">
+                        <img src="imgs/foto-pacote -chips-batata-doce.jpeg" alt="Chips de Batata Doce">
+                    </label>
+
+                    <label for="item-3" class="card-carrossel card-carrossel-3">
+                        <img src="imgs/foto-pacote -chips-mandioca.jpeg" alt="Chips de Mandioca">
+                    </label>
+                </div>
+            </div>
+        </article>
+
+        <!--Produtos-->
+        <article class="produtos" id="produtos">
+            <h2>Três sabores, 70g cada.</h2>
+            <p>
+                Pacotes prontos para ser vendido, com a mesma receita simples em todos os sabores.
+            </p>
+            <div class="card-produtos" id="batata-doce">
+                <div class="img-produto">
+                    <img src="imgs/foto-pacote -chips-batata-doce.jpeg" alt="Chips de Batata Doce" >
+                    <img src="imgs/foto-chips-batata-doce.jpeg" alt="Chips de Batata Doce">
+                </div>
+                <div class="produtos-descricao" style="background-color: var(--color-primary-2);">
+                    <h3>Chips de batata-doce</h3>
+                    <p>Fatias finas crocantes, com a cor e o sabor natural da raiz.</p>
+                    <span>70g</span> <span>Produto Artesanal</span>
+                    <a href="#contato">Pedir para minha loja</a>
+                </div>
+            </div>
+
+            <div class="card-produtos" id="banana">
+                <div class="img-produto">
+                    <img src="imgs/foto-pacote -chips-banana.jpeg" alt="Chips de Banana">
+                    <img src="imgs/foto-chips-banana.jpeg" alt="Chips de Banana">
+                </div>
+                <div class="produtos-descricao" style="background-color: var(--color-tertiary-3);">
+                    <h3>Chips de banana</h3>
+                    <p>Fatias longas, douradas e crocantes.</p>
+                    <span>70g</span> <span>Produto Artesanal</span>
+                    <a href="#contato">Pedir para minha loja</a>
+                </div>
+            </div>
+
+            <div class="card-produtos" id="mandioca">
+                <div class="img-produto">
+                    <img src="imgs/foto-pacote -chips-mandioca.jpeg" alt="Chips de Mandioca">
+                    <img src="imgs/foto-chips-mandioca.jpeg" alt="Chips de Mandioca">
+                </div>
+                <div class="produtos-descricao" style="background-color: var(--color-tertiary-4);">
+                    <h3>Chips de mandioca</h3>
+                    <p>Fatias leves e crocantes, com sabor simples da roça.</p>
+                    <span>70g</span> <span>Produto Artesanal</span>
+                    <a href="#contato">Pedir para minha loja</a>
+                </div>
+            </div>
+        </article>
+
+        <!--Onde Encontrar-->
+        <article class="onde-encontrar" id="onde-encontrar">
+            <h2>Onde encontrar a L&Y Chips</h2>
+            <p>Encontre comércios que revendem nosso maravilhoso chips perto de você</p>
+            <hr>
+            <div class="cards-onde-encontrar">
+                <small>Mercado</small>
+                <h3>Supermercado Folini</h3>
+                <ul>
+                    <li>
+                        <p>Av. Dr. José Benetti, Centro, Número 13, <strong>Piacatu - SP</strong></p>
+                    </li>
+                    <li>
+                        <p>CEP 16230-000</p>
+                    </li>
+                    <li>
+                        <p>De Segunda à Sábado, das 8h até 18h30, Domingos até 12h</p>
+                    </li>
+                </ul>
+                <a href="https://maps.app.goo.gl/kj9cgKtmxqRC332y7" target="_blank" rel="external">Ver no mapa</a>
+            </div>
+            <div class="cards-onde-encontrar">
+                <small>Padaria</small>
+                <h3>Padaria Predileta</h3>
+                <ul>
+                    <li>
+                        <p>Av. Dr. José Benetti, Centro, Número 534, <strong>Piacatu - SP</strong></p>
+                    </li>
+                    <li>
+                        <p>CEP 16230-000</p>
+                    </li>
+                    <li>
+                        <p>De Segunda à Quinta, das 5h até 18h30, Sextas e Sábados das 5h30 até 18h, Domingos das 6h até 12h</p>
+                    </li>
+                </ul>
+                <a href="https://maps.app.goo.gl/Dfvjhx9kkHaRNi5V8" target="_blank" rel="external">Ver no mapa</a>
+            </div>
+            <div class="cards-onde-encontrar">
+                <small>Quitanda</small>
+                <h3>Quitanda Roça & Cia</h3>
+                <ul>
+                    <li>
+                        <p>Av. Dr. José Benetti, Centro, Número 392, <strong>Piacatu - SP</strong></p>
+                    </li>
+                    <li>
+                        <p>CEP 16230-000</p>
+                    </li>
+                    <li>
+                        <p>De Segunda à Sábado, das 8h até 19h, Domingos até 12h</p>
+                    </li>
+                </ul>
+                <a href="https://maps.app.goo.gl/44F5bCPDLHwmfT7X6" target="_blank" rel="external">Ver no mapa</a>
+            </div>
+        </article>
+
+        <!--Quem Somos-->
+        <article class="quem-somos" id="quem-somos">
+
+            <div class="descricao-quem-somos">
+                <h2>Direto do produtor, com muito amor.</h2>
+                <p>A <i>L&Y Chips</i> nasceu com um propósito claro: transformar a experiência de comer chips em algo mais saboroso, natural e especial. Acreditamos que um bom snack precisa unir três elementos fundamentais: <i>qualidade, sabor e cuidado em cada detalhe.</i></p>
+                <hr>
+                <h3>Do produtor direto para você</h3>
+                <p>Nossos chips são produzidos com ingredientes selecionados, vindos diretamente do produtor. Isso garante o frescor, a crocância e aquele gostinho caseiro que você só encontra em alimentos feitos com verdadeira dedicação. Valorizamos processos simples, honestos e transparentes, sempre priorizando o respeito ao alimento e a você, nosso consumidor.</p>
+                <hr>
+                <h3>Tradição, carinho e inovação</h3>
+                <p>Cada pacote da L&Y Chips carrega a mistura perfeita entre receita caseira e praticidade. Criamos uma alternativa deliciosa e cheia de personalidade para acompanhar a sua rotina, para compartilhar com amigos ou para tornar seus melhores momentos ainda mais leves e saborosos.</p>
+            </div>
+
+            <div class="imagens-chips">
+                <img src="imgs/foto-chips-batata-doce.jpeg" alt="Foto do chips de batata doce" id="foto-batata-doce">
+                <img src="imgs/foto-chips-mandioca.jpeg" alt="Foto do chips de mandioca" id="foto-mandioca">
+                <img src="imgs/foto-chips-banana.jpeg" alt="Foto do chips de banana" id="foto-banana">
+            </div>
+        </article>
+    </main>
+    <!-----------------------Extra----------------------------------->
+    <aside>
+        <!--Contato-->
+        <article class="contato" id="contato">
+            <h2>Quer revender a L&Y Chips?</h2>
+            <p>Conte sobre o seu comércio e a gente responde com sabores, quantidades e entregas.</p>
+
+            <div class="card-contato">
+                <h3>Entre em contato com a L&Y Chips</h3>
+                <a href="https://www.instagram.com/ly.chips/" target="_blank" rel="external"><i class="fa-brands fa-square-instagram"></i></a>
+                <p><strong>Instagram</strong> @ly.chips</p>
+                <hr>
+                <a href="https://wa.me/5518997786723?text=Ol%C3%A1%2C%20Venho%20pelo%20*site*%20e%20quero%20revender!" target="_blank" rel="external"><i class="fa-brands fa-square-whatsapp"></i></a>
+                <p><strong>WhatsApp</strong> (18) 99778-6723</p>
+                <hr>
+                <a href="tel:+5518997786723"><i class="fa-solid fa-square-phone"></i></a>
+                <p><strong>Telefone</strong>(18) 99778-6723</p>
+                <hr>
+                <a href="mailto:ly.chips@https://gmail.com!?body=Ol%C3%A1%2C%20Venho%20pelo%20*site*%20e%20quero%20revender!"><i class="fa-solid fa-square-envelope"></i></a>
+                <p><strong>E-mail</strong> ly.chips@gmail.com</p>
+
+            </div>
+        </article>
+    </aside>
+    <!--------------------------Rodapé-------------------------------->
+    <footer>
+        <img src="imgs/logo-ly-chips-quadrado.png" alt="Logo da ly chips">
+        <small id="links">
+            <a href="mailto:ly.chips@https://gmail.com" target="_blank" rel="external"><i class="fa-regular fa-envelope"></i></a>
+            <a href="tel:+5518997786723" target="_blank" rel="external"><i class="fa-solid fa-phone"></i></a>
+            <a href="https://wa.me/5518997786723" target="_blank" rel="external"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/ly.chips/" target="_blank" rel="external"><i class="fa-brands fa-instagram"></i></a>
+        </small>
+        <br><small id="descricao">Qualidade que você sente, carinho que você prova.</small>
+        <br>
+        <small id="copy"><i class="fa-regular fa-copyright"></i> 2026 L&Y Chips</small>
+
+        <small id="creditos">Site criado por <a href="https://github.com/raphaeldev17"> <i class="fa-brands fa-github"></i> Raphael.</a></small>
+    </footer>
+</body>
+
+</html>
