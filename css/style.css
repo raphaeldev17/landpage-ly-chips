@@ -26,6 +26,9 @@ header {
     user-select: none;
     -webkit-user-select: none;
     -ms-user-select: none; 
+    container-type: scroll-state; 
+
+    
 
     nav {
         display: flex;
@@ -36,7 +39,7 @@ header {
         width: 100%;
         padding: 0px 30px;
         background-color: var(--color-default-2);
-        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.293);
+        transition: box-shadow 0.3s ease;
 
         a:first-child {
             width: 50%;
@@ -167,6 +170,11 @@ header {
 
         a:last-child {
             display: none;
+        }
+    }
+    @container scroll-state(stuck: top) {
+        nav{
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.293);
         }
     }
 }
