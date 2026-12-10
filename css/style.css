@@ -44,8 +44,7 @@ header {
             width: 50%;
 
             img {
-                min-width: 80px;
-                max-width: 100px;
+                width: 80px;
                 border-radius: 50%;
                 order: 1;
             }
