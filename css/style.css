@@ -23,6 +23,9 @@ header {
     position: sticky;
     z-index: 10;
     top: 0px;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none; 
 
     nav {
         display: flex;
@@ -174,6 +177,9 @@ main {
     padding: 10px 30px;
 
     article.home {
+        user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select: none; 
         display: flex;
         flex-flow: column nowrap;
         align-items: center;
@@ -245,6 +251,9 @@ main {
     }
 
     article.produtos {
+        user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select: none; 
         h2 {
             font-family: var(--font-alternative);
             font-size: 2.2em;
@@ -447,6 +456,9 @@ main {
     }
 
     article.quem-somos {
+        user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select: none; 
         h2 {
             font-size: 2.2em;
             font-family: var(--font-alternative);
@@ -584,6 +596,9 @@ footer {
     color: var(--color-default-1);
     font-weight: 200;
     position: relative;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none; 
 
     img {
         width: 125px;
