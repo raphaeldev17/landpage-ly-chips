@@ -28,8 +28,6 @@ header {
     -ms-user-select: none; 
     container-type: scroll-state; 
 
-    
-
     nav {
         display: flex;
         justify-content: space-between;
@@ -40,6 +38,7 @@ header {
         padding: 0px 30px;
         background-color: var(--color-default-2);
         transition: box-shadow 0.3s ease;
+        overscroll-behavior: contain;
 
         a:first-child {
             width: 50%;
