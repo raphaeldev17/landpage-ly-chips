@@ -31,7 +31,7 @@ header {
         align-content: center;
         flex-flow: row wrap;
         width: 100%;
-        padding: 10px 30px;
+        padding: 0px 30px;
         background-color: var(--color-default-2);
         box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.293);
 
@@ -110,6 +110,7 @@ header {
                 box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.304);
                 order: 3;
                 margin: auto;
+                margin-bottom: 15px;
                 width: 100%;
 
 
@@ -478,6 +479,7 @@ main {
             display: flex;
             flex-flow: row wrap;
             justify-content: space-between;
+            gap: 2%;
             margin-top: 50px;
 
             #foto-batata-doce {
@@ -486,25 +488,23 @@ main {
                 object-fit: cover;
                 border-radius: 50px;
                 margin: 8px;
+
             }
 
             #foto-mandioca {
-                width: 43%;
+                width: 49%;
                 height: 270px;
                 object-fit: cover;
                 border-radius: 50px;
-                margin: 8px;
 
 
             }
 
             #foto-banana {
-                width: 43%;
+                width: 49%;
                 height: 270px;
                 object-fit: cover;
                 border-radius: 50px;
-                margin: 8px;
-
 
             }
         }
@@ -708,12 +708,26 @@ footer {
             }
         }
     }
+    footer{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        padding-top: 25px;
+        #box-flex-1-footer{
+            display: flex;
+            flex-flow: column;
+            #links{
+                flex-flow: row;
+                position: static;
+                margin-top: 5px;
+            }
+        }
+    }
 }
 
 @media screen and (min-width: 1300px) {
     header {
         nav {
-
             label {
                 display: none;
             }
@@ -891,5 +905,20 @@ footer {
 
     aside {
         padding: 15px 150px;
+    }
+    footer{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-around;
+        padding-top: 25px;
+        #box-flex-1-footer{
+            display: flex;
+            flex-flow: column;
+            #links{
+                flex-flow: row;
+                position: static;
+                margin-top: 5px;
+            }
+        }
     }
 }
