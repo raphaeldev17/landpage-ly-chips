@@ -100,16 +100,15 @@ header {
         input {display: none;}
 
         input#menu-checkbox:checked {
-            /*Display flex para o menu em telas menores*/
             &+.caixa-label {
                 display: flex;
                 flex: 0 0 50%;
                 justify-content: end;
 
                 label {
-                    #icon-menu-checked {display: inline-block;/*De None para Inline-block o icon de seta do menu*/}
+                    #icon-menu-checked {display: inline-block;}
 
-                    #icon-menu {display: none;/*Tira o icon de menu*/}
+                    #icon-menu {display: none;}
                 }
             }
 
