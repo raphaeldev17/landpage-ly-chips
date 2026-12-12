@@ -16,7 +16,7 @@
 
 <body>
     <!---------------------------- Cabeçalho ------------------------------>
-    <header>
+    <header class="no-selection">
         <nav>
             <a href="#home"><img src="imgs/logo-ly-chips-quadrado.png" alt="logo da ly chips"></a>
 
@@ -29,18 +29,18 @@
                 </label>
             </div>
             <ul>
-                <li><a href="#produtos" class="link-list">Produtos</a></li>
-                <li><a href="#onde-encontrar" class="link-list">Onde Encontrar</a></li>
-                <li><a href="#quem-somos" class="link-list">Quem Somos</a></li>
-                <li><a href="#contato" class="link-list">Contato</a></li>
+                <li><a href="#produtos" class="btn link-list">Produtos</a></li>
+                <li><a href="#onde-encontrar" class="btn link-list">Onde Encontrar</a></li>
+                <li><a href="#quem-somos" class="btn link-list">Quem Somos</a></li>
+                <li><a href="#contato" class="btn link-list">Contato</a></li>
             </ul>
-            <a href="#contato" class="link-contato">Quero Revender</a>
+            <a href="#contato" class="btn link-contato">Quero Revender</a>
         </nav>
     </header>
     <!-------------------------Conteúdo Principal--------------------------------->
     <main>
         <!--Home-->
-        <article class="home" id="home">
+        <article class="home no-selection" id="home">
             <div class="descricao-home">
                 <h1>Chips feitos em casa, direto do campo.</h1>
                 <p>
@@ -48,8 +48,8 @@
                     empórios,
                     entre outros.
                 </p>
-                <a href="#contato" id="button-home-1">Quero Revender</a>
-                <a href="#onde-encontrar" id="button-home-2">Achar na minha cidade</a>
+                <a href="#contato" id="button-home-1" class="btn">Quero Revender</a>
+                <a href="#onde-encontrar" id="button-home-2" class="btn">Achar na minha cidade</a>
             </div>
             <!--Carrossel-->
             <div class="carrossel-wrapper">
@@ -74,7 +74,7 @@
         </article>
 
         <!--Produtos-->
-        <article class="produtos" id="produtos">
+        <article class="produtos no-selection" id="produtos">
             <h2>Três sabores, 70g cada.</h2>
             <p>
                 Pacotes prontos para ser vendido, com a mesma receita simples em todos os sabores.
@@ -88,7 +88,7 @@
                     <h3>Chips de batata-doce</h3>
                     <p>Fatias finas crocantes, com a cor e o sabor natural da raiz.</p>
                     <span>70g</span> <span>Produto Artesanal</span>
-                    <a href="#contato">Pedir para minha loja</a>
+                    <a href="#contato" class="btn">Pedir para minha loja</a>
                 </div>
             </div>
 
@@ -101,7 +101,7 @@
                     <h3>Chips de banana</h3>
                     <p>Fatias longas, douradas e crocantes.</p>
                     <span>70g</span> <span>Produto Artesanal</span>
-                    <a href="#contato">Pedir para minha loja</a>
+                    <a href="#contato" class="btn">Pedir para minha loja</a>
                 </div>
             </div>
 
@@ -114,13 +114,13 @@
                     <h3>Chips de mandioca</h3>
                     <p>Fatias leves e crocantes, com sabor simples da roça.</p>
                     <span>70g</span> <span>Produto Artesanal</span>
-                    <a href="#contato">Pedir para minha loja</a>
+                    <a href="#contato" class="btn" >Pedir para minha loja</a>
                 </div>
             </div>
         </article>
 
         <!--Onde Encontrar-->
-        <article class="onde-encontrar" id="onde-encontrar">
+        <article class="onde-encontrar no-selection" id="onde-encontrar">
             <h2>Onde encontrar a L&Y Chips</h2>
             <p>Encontre comércios que revendem nosso maravilhoso chips perto de você</p>
             <hr>
@@ -197,9 +197,9 @@
             </div>
 
             <div class="imagens-chips">
-                <img src="imgs/foto-chips-batata-doce.jpeg" alt="Foto do chips de batata doce" id="foto-batata-doce">
-                <img src="imgs/foto-chips-mandioca.jpeg" alt="Foto do chips de mandioca" id="foto-mandioca">
-                <img src="imgs/foto-chips-banana.jpeg" alt="Foto do chips de banana" id="foto-banana">
+                <img src="imgs/foto-chips-batata-doce.jpeg" alt="Foto do chips de batata doce" class="image-cima">
+                <img src="imgs/foto-chips-mandioca.jpeg" alt="Foto do chips de mandioca" id="foto-mandioca" class="images-baixo">
+                <img src="imgs/foto-chips-banana.jpeg" alt="Foto do chips de banana" id="foto-banana" class="images-baixo">
             </div>
         </article>
     </main>
@@ -232,7 +232,7 @@
         </article>
     </aside>
     <!--------------------------Rodapé-------------------------------->
-    <footer>
+    <footer class="no-selection">
         <div id="box-flex-1-footer">
             <img src="imgs/logo-ly-chips-quadrado.png" alt="Logo da ly chips">
             <small id="links">
