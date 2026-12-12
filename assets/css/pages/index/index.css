@@ -1,0 +1,25 @@
+@charset "UTF-8";
+/*Uso do Google Fonts (Para fontes) e Font Awesome (Para Icons)*/
+
+/*Config Globais*/
+@import url("../../global/global.css");
+
+/*Header*/
+@import url("partials/header.css");
+
+/*Main*/
+@import url("partials/main.css");
+
+/*Aside*/
+@import url("partials/aside.css");
+
+/*Footer*/
+@import url("partials/footer.css");
+
+/*Carrossel - Parte Feita com IA*/
+@import url("partials/carrossel.css");
+
+
+
+
+

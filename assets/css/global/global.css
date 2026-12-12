@@ -1,0 +1,16 @@
+@charset "UTF-8";
+
+/*Estilos de Textos Globais*/
+@import url("text.css");
+
+/*Resetar os estilos padrões*/
+@import url("normalize.css");
+
+/*Tirar seleção do usuário*/
+@import url("tirar-selecao.css");
+
+/*Variáveis de Cor e Fontes*/
+@import url("variables.css");
+
+/*Estilos de elementos globais*/
+@import url("elements.css");
