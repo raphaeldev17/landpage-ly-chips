@@ -29,7 +29,6 @@ O projeto tem dois objetivos principais: **captar lojistas e comércios interess
 
 * **HTML5:** Estruturação semântica do conteúdo.
 * **CSS3:** Estilização modularizada, layout responsivo e identidade visual da marca.
-* **JavaScript:** Interatividade e comportamentos dinâmicos da página.
 * **GitHub Pages:** Hospedagem gratuita da aplicação estática.
 
 ---
