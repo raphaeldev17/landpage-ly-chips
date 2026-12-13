@@ -4,7 +4,7 @@ Landing page desenvolvida para a **L&Y Chips**, marca artesanal de chips naturai
 
 O projeto tem dois objetivos principais: **captar lojistas e comércios interessados em revender os produtos** e **ajudar consumidores finais a encontrarem pontos de venda locais**.
 
-🔗 **Acesse o projeto online:** [raphaeldev17.github.io/landpage-ly-chips](https://github.io)
+🔗 **Acesse o projeto online:** [raphaeldev17.github.io/landpage-ly-chips](https://raphaeldev17.github.io/landpage-ly-chips/)
 
 ---
 
