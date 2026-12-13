@@ -4,7 +4,6 @@ aside {
     background-color: var(--color-secondary-2);
     padding: 15px 30px;
     h3 {
-        font-size: 1.5em;
         font-family: var(--font-alternative);
         color: var(--color-primary-3);
         margin-top: 40px;

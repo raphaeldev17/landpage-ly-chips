@@ -97,7 +97,6 @@ main {
             }
             h3 {
                 margin-top: 25px;
-                font-size: 1.5em;
                 color: var(--color-default-2);
             }
             p {color: var(--color-default-2);}
@@ -147,7 +146,6 @@ main {
                 font-weight: bold;
             }
             h3 {
-                font-size: 1.5em;
                 color: var(--color-primary-3);
                 text-shadow: 1px 1px 2px var(--color-primary-3);
             }
@@ -181,7 +179,6 @@ main {
     article.quem-somos {
         margin-top: 40px;
         h3 {
-            font-size: 1.5em;
             font-family: var(--font-alternative);
             color: var(--color-primary-3);
             margin-top: 40px;
