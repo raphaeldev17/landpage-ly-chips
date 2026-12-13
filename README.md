@@ -1,4 +1,4 @@
-# 🥔 L&Y Chips — Landing Page Institucional
+# L&Y Chips — Landing Page Institucional
 
 Landing page desenvolvida para a **L&Y Chips**, marca artesanal de chips naturais (mandioca, batata-doce e banana) produzidos em Piacatu - SP. 
 
@@ -29,7 +29,6 @@ O projeto tem dois objetivos principais: **captar lojistas e comércios interess
 
 * **HTML5:** Estruturação semântica do conteúdo.
 * **CSS3:** Estilização modularizada, layout responsivo e identidade visual da marca.
-* **JavaScript:** Interatividade e comportamentos dinâmicos da página.
 * **GitHub Pages:** Hospedagem gratuita da aplicação estática.
 
 ---
