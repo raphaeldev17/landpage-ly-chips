@@ -2,7 +2,7 @@
 
 aside {
     background-color: var(--color-secondary-2);
-    padding: 15px 30px;
+    padding: 15px 15px;
     h3 {
         font-family: var(--font-alternative);
         color: var(--color-primary-3);
@@ -16,12 +16,12 @@ aside {
             display: inline-block;
             font-size: 1.1em;
             font-weight: 600;
-            width: 100px;
+            width: 130px;
             color: var(--color-primary-3);
         }
-        strong#email {max-width: 80px;}
+        strong#email {width:max-content;}
         a {
-            margin-left: 30px;
+            margin-left: 15px;
             font-size: 2em;
             position: relative;
             bottom: -5px;
