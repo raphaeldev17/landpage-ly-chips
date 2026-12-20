@@ -3,6 +3,7 @@
 aside {
     background-color: var(--color-secondary-2);
     padding: 15px 15px;
+
     h3 {
         font-family: var(--font-alternative);
         color: var(--color-primary-3);
@@ -10,8 +11,12 @@ aside {
         margin-bottom: 10px;
         text-shadow: 1px 1px 2px var(--color-primary-3);
     }
+
     .card-contato {
-        p {display: inline-block;}
+        p {
+            display: inline-block;
+        }
+
         strong {
             display: inline-block;
             font-size: 1.1em;
@@ -19,15 +24,28 @@ aside {
             width: 130px;
             color: var(--color-primary-3);
         }
-        strong#email {width:max-content;}
+
+        strong#email {
+            width: max-content;
+        }
+
         a {
             margin-left: 15px;
             font-size: 2em;
             position: relative;
             bottom: -5px;
             color: var(--color-primary-3);
-            &:hover {color: var(--color-primary-2);}
+
+            &:hover {
+                color: var(--color-primary-2);
+            }
         }
+    }
+}
+
+@media screen and (min-width: 500px) and (max-width: 1300px) {
+    aside div.card-contato p strong#email {
+        width: 130px;
     }
 }
 
@@ -35,9 +53,19 @@ aside {
 @media screen and (min-width: 1300px) {
     aside {
         padding: 15px 150px;
-        p {
-            width: 50%;
-            strong{margin-right: 40px;}
+
+        div.card-contato {
+            p {
+                width: 50%;
+
+                strong {
+                    margin-right: 40px;
+
+                    &#email {
+                        width: 130px;
+                    }
+                }
+            }
         }
     }
 }
