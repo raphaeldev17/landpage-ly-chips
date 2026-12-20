@@ -2,9 +2,9 @@
 
 Landing page desenvolvida para a **L&Y Chips**, marca artesanal de chips naturais (mandioca, batata-doce e banana) produzidos em Piacatu - SP. 
 
-O projeto tem dois objetivos principais: **captar lojistas e comércios interessados em revender os produtos** e **ajudar consumidores finais a encontrarem pontos de venda locais**.
+O projeto tem dois objetivos principais: **captar lojistas e comércios interessados em revender os produtos** e **ajudar consumidores finais a encotrarem em sua cidade**.
 
-🔗 **Acesse o projeto online:** [raphaeldev17.github.io/landpage-ly-chips](https://raphaeldev17.github.io/landpage-ly-chips/)
+🔗 **Acesse o projeto online:** [raphaeldev17.github.io/landpage-ly-chips](https://lychips.com)
 
 ---
 
